@@ -803,7 +803,7 @@ export class BrewBrewingGraphComponent implements OnInit, OnDestroy, DoCheck {
   }
 
   /**
-   * The axis settings with weight and time from the last brews of the chosen
+   * The axis settings with the weight from the last brews of the chosen
    * method, from their stored values only, never their graph files.
    */
   private liveAxisSettings() {
